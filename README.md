@@ -8,9 +8,9 @@ grade at or above the threshold, attendance at or above the threshold in every e
 
 [![The student's answer: you qualify for a reference letter, and which of the three conditions are met](docs/screenshot-result.png)](docs/screenshot-result.png)
 
-**Try the interactive sample:** https://nickkklian.github.io/Prof-Reference-System/ — the professor's queue with three fictional students, their course evidence and letter notes. To use your own roster, grades and files, run it on your own machine:
+**Try the interactive sample:** https://nickkklian.github.io/Prof-Reference-System/ — check five fictional cases against the three conditions, then prepare letters for the three in the professor's queue, with their course evidence and notes. To use your own roster, grades and files, run it on your own machine:
 
-![Letterkeep sample queue and letter notes](docs/screenshot-workspace.png)
+![The online sample: the letter queue with one student's grade, attendance, course evidence and notes](docs/screenshot-workspace.png)
 
 ```bash
 python3 -m pip install -r requirements.txt
