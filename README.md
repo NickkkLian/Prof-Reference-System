@@ -176,5 +176,5 @@ roster.spec           PyInstaller configuration for the desktop bundle
 
 MIT — see [LICENSE](LICENSE).
 
-This repository is the v1 snapshot, kept as a public sample; the version in use is maintained privately
+This repository is the v1 snapshot, kept as a public sample; the private version was used in 2026
 and is not reflected here.
