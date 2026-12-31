@@ -2,9 +2,9 @@
 
 **Students check whether they qualify for a reference letter before they ask. In this sample, the roster, the grades and the files stay on the machine it runs on.**
 
-Built for a faculty client (name withheld) who was spending each term's last weeks answering the same question by
-hand. A student uploads a transcript and a letter of interest and gets an answer on three conditions: on the roster,
-grade at or above the threshold, attendance at or above the threshold in every enrolment.
+Built for a UBC professor (name withheld). A student uploads a transcript and a
+letter of interest and gets an answer on three conditions: on the roster, grade at or above the threshold, attendance
+at or above the threshold in every enrolment.
 
 [![The student's answer: you qualify for a reference letter, and which of the three conditions are met](docs/screenshot-result.png)](docs/screenshot-result.png)
 
@@ -176,5 +176,5 @@ roster.spec           PyInstaller configuration for the desktop bundle
 
 MIT — see [LICENSE](LICENSE).
 
-This repository is the v1 snapshot, kept as a public sample; the private version was used in 2026
-and is not reflected here.
+This repository is the v1 snapshot, kept as a public sample; the private version was delivered in
+June 2026 and is not reflected here.
