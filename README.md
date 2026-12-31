@@ -1,6 +1,6 @@
 # Letterkeep
 
-**Students check whether they qualify for a reference letter before they ask — the roster, the grades and the files never leave the professor's own machine.**
+**Students check whether they qualify for a reference letter before they ask. In this sample, the roster, the grades and the files stay on the machine it runs on.**
 
 Built for a faculty client (name withheld) who was spending each term's last weeks answering the same question by
 hand. A student uploads a transcript and a letter of interest and gets an answer on three conditions: on the roster,
